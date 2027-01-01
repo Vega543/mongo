@@ -3,51 +3,51 @@
     {
       "id": "coldfuse",
       "name": "Coldfuse",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "tagline": "Sweden against Svenska Police: plant the bomb or stop it.",
-      "description": "Coldfuse is a fast online 5 against 5 shooter with 36 guns, four knives, grenades, and three maps: a warehouse, a fjord village and an ice station. Play against a friend, fill the teams with bots, or practise alone. It also has bunny hopping, a surf hall, an inventory with skins and cases, and a crosshair maker.\n\nPlay with a friend\nOne of you presses Play with friends, picks a map and hosts. Press Esc, copy the address under \"Friends can join\" and send it only to the friend you play with. Your friend presses Play with friends, Paste and Join. If Windows asks, let Coldfuse use the network. Both of you need the same version.\n\nWhat you need\n64-bit Windows, a DirectX 12 graphics card and about 4.5 GB of free memory. This is an early version.",
+      "description": "Coldfuse is a fast online 5 against 5 shooter with 36 guns, four knives, grenades, and three maps: a warehouse, a fjord village and an ice station. Play against a friend, fill the teams with bots, or practise alone. It also has bunny hopping, a surf hall, an inventory with skins and cases, and a crosshair maker.\n\nPlay with a friend\nOne of you presses Play with friends, picks a map and hosts. Press Esc and copy the short code under \"Friends can join\", then send it to your friend. Your friend presses Play with friends, types the code and presses Join. The code works until the host leaves the match. If Windows asks, let Coldfuse use the network. Both of you need the same version, so update Coldfuse in Mongo first.\n\nWhat you need\n64-bit Windows, a DirectX 12 graphics card, about 4.5 GB of free memory and internet to play with friends. This is an early version.",
       "exe": "Coldfuse/Coldfuse.exe",
       "keep": [
         "Coldfuse/Coldfuse/Saved"
       ],
-      "installed": 3135205412,
-      "cover": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/cover.jpg",
-      "banner": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/shot-teams.jpg",
+      "installed": 3160515529,
+      "cover": "https://raw.githubusercontent.com/Vega543/mongo/main/coldfuse/cover.jpg",
+      "banner": "https://raw.githubusercontent.com/Vega543/mongo/main/coldfuse/shot-teams.jpg",
       "shots": [
-        "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/shot-site.jpg",
-        "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/shot-village.jpg",
-        "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/shot-station.jpg"
+        "https://raw.githubusercontent.com/Vega543/mongo/main/coldfuse/shot-site.jpg",
+        "https://raw.githubusercontent.com/Vega543/mongo/main/coldfuse/shot-village.jpg",
+        "https://raw.githubusercontent.com/Vega543/mongo/main/coldfuse/shot-station.jpg"
       ],
       "parts": [
         {
-          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/Coldfuse-0.1.0.zip.001",
+          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.2.0/Coldfuse-0.2.0.zip.001",
           "size": 500000000,
-          "sha256": "def4eb8d285b9901a48d8203ae88b8e6c59291e8da8f53e23470ad452d5e3e60"
+          "sha256": "ff222d5f87f81c9cb321a6356bab215e7f51a4197f1177133a7781fe62bf88b1"
         },
         {
-          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/Coldfuse-0.1.0.zip.002",
+          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.2.0/Coldfuse-0.2.0.zip.002",
           "size": 500000000,
-          "sha256": "f0f0954583646e835bc76b7e2ca691f2c9be9f4fb6bc1c0d53d4d490f3284f12"
+          "sha256": "9f47b4d318bf4517f65247132a4e38dca1f29e361075163350bf48c20880de29"
         },
         {
-          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/Coldfuse-0.1.0.zip.003",
+          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.2.0/Coldfuse-0.2.0.zip.003",
           "size": 500000000,
-          "sha256": "de76c4c0984f33a4d639c8422d6410d512d8a4fd78439ffce396de5696321fcd"
+          "sha256": "3e053d8ccf8a71c3b39407edac75d39aa1fa92b7637fd97b9a66533b605109b9"
         },
         {
-          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/Coldfuse-0.1.0.zip.004",
+          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.2.0/Coldfuse-0.2.0.zip.004",
           "size": 500000000,
-          "sha256": "d30d5947e10d858d558c1a5d66a7a9c2346e02733d2129e6fb863f2f57e0dea1"
+          "sha256": "d833097dd451ec63e3c7dc527b0f02a7fdc87ef7adf6ce40a6be9c12d15d784b"
         },
         {
-          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/Coldfuse-0.1.0.zip.005",
+          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.2.0/Coldfuse-0.2.0.zip.005",
           "size": 500000000,
-          "sha256": "f76a899fe15f7c3d22a035eeb441132d1d2474c4d4fba2738b770282f94cb1a4"
+          "sha256": "47fc3502f0408ed1f7b7987b1f25d3cb9f64ac3f9f8e69239f4c44b765707602"
         },
         {
-          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.1.0/Coldfuse-0.1.0.zip.006",
-          "size": 316706510,
-          "sha256": "d61fbae0edf164ce79d95838449517006d13425e364f51162c9f8e7500dd822b"
+          "url": "https://github.com/Vega543/mongo/releases/download/coldfuse-0.2.0/Coldfuse-0.2.0.zip.006",
+          "size": 328495142,
+          "sha256": "832017146dda56a3befbc04d7828db1580d0a2d5a3c12c5647a69e558b6008ae"
         }
       ]
     }
